@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+
+    <style>
+      .main-title {
+        background-color: black;
+        color: white;
+
+        text-align: center;
+
+        font-size: 2rem;
+      }
+
+      body {
+        background-color: white;
+        color: black;
+
+        transition: all 0.3s;
+      }
+
+      .dark-theme {
+        background-color: black;
+        color: white;
+      }
+    </style>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <!-- <h1
+      class="heading-styles dark-text"
+      id="title"
+      style="text-transform: uppercase"
+    >
+      Hello World
+
+      <span style="display: none">
+        amet consectetur adipisicing elit. Aut, sit.
+      </span>
+    </h1>
+
+    <p class="text">Lorem ipsum dolor sit</p>
+
+    <p class="text">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut, sit.
+    </p>
+
+    <button id="btn" type="button">Add Style</button>
+    <button id="btn-1" type="button">Remove Style</button>
+    <button id="btn-2" type="button">Toggle Style</button>
+
+    <a href="#">WebSite</a> -->
+
+    <header>
+      <div class="input">
+        <input type="text" id="todo-input" value="" />
+        <button type="button" class="primary-btn">Add</button>
+      </div>
+    </header>
+
+    <main>
+      <p>You have <span id="quantity">0</span> items</p>
+
+      <ul class="todos"></ul>
+    </main>
+  </body>
+</html>

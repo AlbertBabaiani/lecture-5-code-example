@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+
+  box-sizing: border-box;
+}
+
+header {
+  text-align: center;
+
+  background-color: rgb(71, 57, 57);
+
+  padding: 3rem;
+}
+
+.input {
+  display: flex;
+  justify-content: center;
+
+  max-width: 20rem;
+
+  margin-inline: auto;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+}
+
+.input input {
+  border: none;
+  height: 3rem;
+
+  width: 80%;
+
+  font-size: 1.3rem;
+
+  padding-left: 1rem;
+}
+
+.input button {
+  width: 20%;
+  border: none;
+  background-color: aqua;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+main {
+  text-align: center;
+
+  padding-block: 2rem;
+}
+
+main p {
+  font-size: 2rem;
+}
+
+.todos {
+  max-width: 30rem;
+  margin-inline: auto;
+
+  margin-top: 3rem;
+
+  /* list-style: none; */
+}
